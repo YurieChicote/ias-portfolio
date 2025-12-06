@@ -221,6 +221,126 @@ section {
     line-height: 1.6;
 }
 
+/* Knowledge & Insights Section */
+.knowledge {
+    background: rgba(13, 71, 161, 0.3);
+}
+
+.knowledge-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.knowledge-card {
+    background: linear-gradient(135deg, var(--bg-card) 0%, rgba(26, 35, 126, 0.8) 100%);
+    padding: 3rem;
+    border-radius: 15px;
+    text-align: center;
+    margin-bottom: 3rem;
+    border: 2px solid var(--accent-blue);
+    box-shadow: 0 10px 40px rgba(66, 165, 245, 0.2);
+}
+
+.knowledge-icon {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.knowledge-card h3 {
+    color: var(--accent-blue);
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.knowledge-intro {
+    color: var(--text-light);
+    font-size: 1.2rem;
+    line-height: 1.8;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.insight-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.insight-card {
+    background: var(--bg-card);
+    padding: 2rem;
+    border-radius: 10px;
+    border-left: 4px solid var(--accent-blue);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.insight-card:hover {
+    transform: translateY(-5px) translateX(5px);
+    box-shadow: 0 10px 30px rgba(66, 165, 245, 0.3);
+}
+
+.insight-card h4 {
+    color: var(--accent-blue);
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.insight-card p {
+    color: var(--text-light);
+    line-height: 1.7;
+    font-size: 1rem;
+}
+
+.knowledge-footer {
+    background: var(--bg-card);
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+    border: 2px solid var(--accent-blue);
+}
+
+.knowledge-quote {
+    color: var(--text-light);
+    font-size: 1.1rem;
+    font-style: italic;
+    line-height: 1.8;
+    position: relative;
+    padding: 0 2rem;
+}
+
+.knowledge-quote::before,
+.knowledge-quote::after {
+    content: '"';
+    font-size: 3rem;
+    color: var(--accent-blue);
+    opacity: 0.5;
+    position: absolute;
+}
+
+.knowledge-quote::before {
+    left: 0;
+    top: -10px;
+}
+
+.knowledge-quote::after {
+    right: 0;
+    bottom: -30px;
+}
+
 /* Contact Section */
 .contact-content {
     max-width: 600px;

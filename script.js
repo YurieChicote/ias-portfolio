@@ -50,7 +50,7 @@ const observer = new IntersectionObserver((entries) => {
 
 // Observe all cards
 document.addEventListener('DOMContentLoaded', () => {
-    const cards = document.querySelectorAll('.skill-card, .project-card, .contact-item');
+    const cards = document.querySelectorAll('.skill-card, .project-card, .contact-item, .insight-card, .knowledge-card');
     cards.forEach(card => {
         card.style.opacity = '0';
         card.style.transform = 'translateY(20px)';
